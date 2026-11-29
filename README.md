@@ -1,2 +1,2 @@
 # ubermacht-auto
-Bult for Codex usage.
+Built for Codex usage.
